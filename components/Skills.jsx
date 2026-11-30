@@ -129,6 +129,12 @@ export const skillCards = [
     description: "Managing relational data with PostgreSQL.",
   },
   {
+    name: "MySQL",
+    category: "Database",
+    icon: "mysql",
+    description: "Managing relational data with PostgreSQL.",
+  },
+  {
     name: "SQLite",
     category: "Database",
     icon: "sqlite",
@@ -159,6 +165,12 @@ export const skillCards = [
     category: "Tools",
     icon: "vercel",
     description: "Deploying and hosting modern web applications.",
+  },
+  {
+    name: "Visual Studio Code",
+    category: "Tools",
+    icon:"vscode",
+    description: "A powerful, lightweight code editor for writing, debugging, and managing code with extensions and built-in developer tools."
   },
   {
     name: "Data Structures & Algorithms",

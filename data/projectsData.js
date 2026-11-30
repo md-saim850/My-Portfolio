@@ -5,10 +5,60 @@ import fitlog from "../public/projects/fitlog.jpeg";
 import devStack from "../public/projects/dev-stack.jpeg";
 import Cake from "../public/projects/cake-website.jpeg";
 import apiImg from "../public/projects/API.jpg";
+import fixmate from "../public/projects/Fixmate.png"
 
 export const projects = [
   {
-    id: 1,
+  id: 1,
+  slug: "fixmate",
+  title: "FixMate",
+  category: "Home Service Management Platform",
+  type: "Full Stack",
+  status: "Completed",
+
+  description:
+    "A home service booking platform that connects customers with skilled technicians to request, manage, and pay for professional home services.",
+
+  longDescription:
+    "FixMate is a full-stack home service management platform designed to simplify the process of finding and booking reliable technicians. Customers can explore services, book appointments, track booking status, and make payments. Technicians can manage their services and bookings, while administrators oversee users, service approvals, bookings, and transactions.",
+
+  image: fixmate,
+
+  technologies: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Express.js",
+    "MongoDB",
+    "Better Auth",
+    "JWT",
+    "Tailwind CSS",
+    "Stripe",
+  ],
+
+  features: [
+    "Role-based authentication and authorization",
+    "Service discovery and browsing",
+    "Technician service management",
+    "Service booking and appointment management",
+    "Booking status tracking",
+    "Stripe payment integration",
+    "Admin dashboard and user management",
+    "Service approval and moderation",
+    "Transaction management",
+    "Responsive dashboards for different user roles",
+  ],
+
+  role: "Full Stack Development",
+
+  liveUrl: "https://fixmate-client-navy.vercel.app",
+  githubUrl: "https://github.com/md-saim850/Fixmate-client",
+
+  featured: true,
+  },
+
+  {
+    id: 2,
     slug: "studio-space",
     title: "StudioSpace",
     category: "Studio Booking Platform",
@@ -47,7 +97,7 @@ export const projects = [
   },
 
   {
-    id: 2,
+    id: 3,
     slug: "bazar-dor",
     title: "Bazar Dor",
     category: "E-commerce Application",
@@ -84,7 +134,7 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     slug: "fitlog",
     title: "FitLog",
     category: "Fitness Tracking Application",
@@ -121,7 +171,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     slug: "dev-stack",
     title: "Dev Stack",
     category: "Developer Platform",
@@ -156,7 +206,7 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     slug: "cake-ecommerce",
     title: "Cake E-commerce",
     category: "E-commerce Application",
@@ -194,7 +244,7 @@ export const projects = [
   },
 
   {
-    id: 6,
+    id: 7,
     slug: "manobota-blood-bank",
     title: "Manobota Blood Bank",
     category: "Blood Donor Management API",
