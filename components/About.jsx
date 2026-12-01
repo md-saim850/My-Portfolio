@@ -172,8 +172,8 @@ export default function About() {
             {/* Resume */}
             <div className="flex flex-wrap items-center gap-4 border-t border-zinc-800 pt-6">
               <a
-                href="/MD-Saim-Resume.pdf"
-                download="MD-Saim-Resume.pdf"
+                href="/Md_Saim_Full_Stack_Web_Developer_Resume.pdf"
+                download="Md_Saim_Full_Stack_Web_Developer_Resume.pdf"
                 className="group flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-black transition hover:-translate-y-0.5 hover:bg-zinc-200"
               >
                 Download Resume
