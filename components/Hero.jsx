@@ -108,7 +108,7 @@ export default function Hero() {
               width={500}
               height={500}
               src={profile.image}
-              alt={`${profile.name} — Full Stack Web Developer`}
+              alt={`${profile.name} — Full Stack Developer`}
               className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
             />
 

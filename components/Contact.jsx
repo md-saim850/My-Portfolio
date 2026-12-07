@@ -17,8 +17,8 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "your-email@gmail.com",
-    href: "mailto:your-email@gmail.com",
+    value: "sayeemahmed850@gmail.com",
+    href: "mailto:sayeemahmed850@gmail.com",
   },
   {
     icon: Github,
@@ -52,7 +52,7 @@ export default function Contact() {
       `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
     );
 
-    window.location.href = `mailto:your-email@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:sayeemahmed850@gmail.com?subject=${subject}&body=${body}`;
   };
 
   const handleChange = (e) => {

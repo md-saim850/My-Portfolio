@@ -69,7 +69,7 @@ export default function About() {
               <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-zinc-950">
                 <Image
                   src={profile.image}
-                  alt={`${profile.name} - Full Stack Web Developer`}
+                  alt={`${profile.name} - Full Stack Developer`}
                   fill
                   sizes="(max-width: 1024px) 90vw, 400px"
                   className="object-cover object-top transition duration-700 hover:scale-105"
@@ -119,7 +119,7 @@ export default function About() {
 
               <p className="text-sm leading-7 text-zinc-400 sm:text-base">
                 Hello! I&apos;m {profile.name}, a passionate
-                Full-Stack Web Developer who enjoys turning ideas
+                Full-Stack Developer who enjoys turning ideas
                 into functional and user-friendly web applications.
                 I love exploring new technologies, solving
                 programming problems, and continuously improving
@@ -172,8 +172,8 @@ export default function About() {
             {/* Resume */}
             <div className="flex flex-wrap items-center gap-4 border-t border-zinc-800 pt-6">
               <a
-                href="/Md_Saim_Full_Stack_Web_Developer_Resume.pdf"
-                download="Md_Saim_Full_Stack_Web_Developer_Resume.pdf"
+                href="/Md_Saim_Full_Stack_Developer_Resume.pdf"
+                download="Md_Saim_Full_Stack_Developer_Resume.pdf"
                 className="group flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-black transition hover:-translate-y-0.5 hover:bg-zinc-200"
               >
                 Download Resume
